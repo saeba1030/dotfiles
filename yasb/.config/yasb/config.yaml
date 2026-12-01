@@ -29,7 +29,7 @@ bars:
     widgets:
       left: ["power_menu","active_window","taskbar"]
       center: ["clock","apps","media","obs"]
-      right: ["language","notes","systray","wallpapers","cpu","volume"]
+      right: ["notes","systray","wallpapers","cpu","volume"]
 widgets:
   active_window:
     type: "yasb.active_window.ActiveWindowWidget"
@@ -247,24 +247,3 @@ widgets:
       keybindings:
         - keys: "win+shift+home"
           action: "toggle_menu"
-  language:
-    type: "yasb.language.LanguageWidget"
-    options:
-      label: "{lang[language_code]}-{lang[country_code]}"
-      label_alt: "{lang[full_name]}"
-      update_interval: 5
-      callbacks:
-        on_left: "toggle_menu"
-        on_middle: "do_nothing"
-        on_right: "toggle_label"
-      language_menu:
-        blur: true
-        round_corners: true
-        round_corners_type: "normal"
-        border_color: "system"
-        alignment: "right"
-        direction: "down"
-        offset_top: 6
-        offset_left: 0
-        show_layout_icon: true
-        layout_icon: "\uf11c"

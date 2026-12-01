@@ -27,7 +27,7 @@ bars:
       right: 0
     widgets:
       left: ["power_menu","active_window","taskbar"]
-      center: ["clock","media"]
+      center: ["clock","apps","media"]
       right: ["systray","wallpapers","volume"]
 widgets:
   active_window:
@@ -118,10 +118,12 @@ widgets:
     options:
       label: "{data}"
       app_list:
-        - { icon: "\uf0a2", launch: "notification_center" }
-        - { icon: "\uf002", launch: "search" }
+        # - { icon: "\uf0a2", launch: "notification_center" }
+        # - { icon: "\uf002", launch: "search" }
         - { icon: "\uf437", launch: "cmd /c Taskmgr" }
         - { icon: "\uf489", launch: "wt" }
+        # - { icon: "C:\\Program Files\\Mozilla Firefox\\browser\\VisualElements\\VisualElements_150.png", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" }
+        - { icon: "C:\\Users\\liuyi\\Pictures\\firefox-icon.png", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" }
   github:
     type: "yasb.github.GithubWidget"
     options:

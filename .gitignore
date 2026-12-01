@@ -1,6 +1,7 @@
 lazy-lock.json
 *.log
 *.bak
+notes.json
 
 # Prerequisites
 #*.d

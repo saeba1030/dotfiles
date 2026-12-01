@@ -1,0 +1,176 @@
+.notes-widget {
+    padding: 0;
+}
+.notes-widget .label {
+    font-size: 14px;
+    color: #dbfeb4;
+}
+.notes-widget .icon {
+    font-size: 16px;
+    color: #dbfeb4;
+    font-family: "Segoe Fluent Icons";
+}
+/* Notes Widget Menu */
+.notes-menu {
+    min-width: 400px;
+    max-width: 400px;
+    min-height: 500px;
+    background-color: rgba(27, 27, 27, 0.8);
+}
+/* Floating state - can have different size */
+.notes-menu.floating {
+    min-width: 700px;
+    max-width: 700px;
+    min-height: 500px;
+    max-height: 500px;
+}
+/* Notes Widget Menu Header */
+.notes-menu .notes-header {
+    background-color: rgba(0, 0, 0, 0);
+    padding: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.notes-menu .notes-header .header-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: white;
+}
+.notes-menu .notes-header .float-button,
+.notes-menu .notes-header .close-button {
+    background-color: transparent;
+    border: none;
+    color: #cfcfcf;
+    font-size: 14px;
+    min-height: 32px;
+    max-height: 32px;
+    min-width: 32px;
+    max-width: 32px;
+    font-family: "Segoe Fluent Icons";
+}
+.notes-menu .notes-header .float-button:hover,
+.notes-menu .notes-header .close-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+.notes-menu .notes-header .close-button {
+    margin-left: 8px;
+}
+.notes-menu .note-item {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.notes-menu .note-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.notes-menu .note-item .icon {
+    font-size: 16px;
+    padding: 0 4px;
+    font-family: "Segoe Fluent Icons";
+}
+.notes-menu .delete-button {
+    color: #ff6b6b;
+    background: transparent;
+    border: none;
+    font-size: 12px;
+    min-height: 24px;
+    max-height: 24px;
+    min-width: 24px;
+    max-width: 24px;
+    border-radius: 4px;
+    font-family: "Segoe Fluent Icons";
+}
+.notes-menu .delete-button:hover {
+    background-color: rgba(128, 128, 128, 0.5);
+}
+.notes-menu .copy-button {
+    color: #babfd3;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+    min-height: 24px;
+    max-height: 24px;
+    min-width: 24px;
+    max-width: 24px;
+    border-radius: 4px;
+    margin-bottom: 4px;
+    font-family: "Segoe Fluent Icons";
+}
+.notes-menu .copy-button:hover {
+    background-color: rgba(128, 128, 128, 0.5);
+}
+.notes-menu .copy-button:pressed {
+    color: #ffffff;
+}
+.notes-menu .note-item .title {
+    font-size: 13px;
+    /* font-family: 'Segoe UI' */
+}
+.notes-menu .note-item .date {
+    font-size: 12px;
+    /* font-family: 'Segoe UI'; */
+    color: rgba(255, 255, 255, 0.4);
+}
+.notes-menu .empty-list {
+    /* font-family: 'Segoe UI'; */
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 24px;
+    font-weight: 600;
+    padding: 10px 0 20px 0;
+}
+.notes-menu .add-button,
+.notes-menu .cancel-button {
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 4px;
+    color: white;
+    /* font-family: 'Segoe UI' */
+}
+.notes-menu .cancel-button {
+    margin-left: 4px;
+}
+.notes-menu .add-button:hover,
+.notes-menu .cancel-button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.notes-menu .scroll-area {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+.notes-menu .note-input {
+    background-color: rgba(48, 48, 48, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    /* font-family: 'Segoe UI'; */
+    font-size: 14px;
+    max-height: 30px;
+    padding: 4px;
+    border-radius: 6px;
+}
+.notes-menu.floating .note-input {
+    max-height: 100px;
+}
+.note-input:focus {
+    border: 1px solid #4c90fd;
+}
+.notes-menu .input-copy-button {
+    color: #babfd3;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+    min-height: 24px;
+    max-height: 24px;
+    min-width: 24px;
+    max-width: 24px;
+    border-radius: 4px;
+    margin-top: 2px;
+    margin-right: 2px;
+    font-family: "Segoe Fluent Icons";
+}
+.notes-menu .input-copy-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.notes-menu .input-copy-button:pressed {
+    color: #ffffff;
+}
+

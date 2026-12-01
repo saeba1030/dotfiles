@@ -29,7 +29,7 @@ bars:
     widgets:
       left: ["power_menu","active_window","taskbar"]
       center: ["clock","apps","media","obs"]
-      right: ["systray","wallpapers","cpu","volume"]
+      right: ["notes","systray","wallpapers","cpu","volume"]
 widgets:
   active_window:
     type: "yasb.active_window.ActiveWindowWidget"
@@ -217,4 +217,33 @@ widgets:
       show_scene_name: true
       show_stream_stats: true
       tooltip: true
-
+  notes:
+    type: "yasb.notes.NotesWidget"
+    options:
+      label: "<span>\ue70b</span> {count}"
+      label_alt: "{count} notes"
+      # data_path: "~/Documents/my-notes.json"  # Optional: custom JSON file path
+      menu:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        show_date_time: true
+      icons:
+        note: "\ue70b"
+        delete: "\ue74d"
+        copy: "\ue8c8"
+        float_on: "\ue922"
+        float_off: "\ue923"
+        close: "\ue8bb"
+      callbacks:
+        on_left: "toggle_menu"
+        on_middle: "do_nothing"
+        on_right: "toggle_label"
+      keybindings:
+        - keys: "win+shift+home"
+          action: "toggle_menu"

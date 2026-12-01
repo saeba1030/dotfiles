@@ -1,7 +1,7 @@
 /* --- Root Variables (Colors) --- */
 :root {
     /* --- Mica Inspired Color Variables --- */
-    --background-color: rgba(30, 34, 40, 0.7);
+    --background-color: rgba(30, 34, 40, 0.3);
     --foreground-color: rgb(237, 238, 240);
     --accent-color: #0078d4;
     --border-color: rgb(53, 59, 69);
@@ -16,7 +16,8 @@
 @import "02-notes.css";
 /* @import "03-language.css"; */
 @import "04-cpu.css";
-@import "12-calendar-popup.css";
+/* @import "12-calendar-popup.css"; */
+@import "13-calendar-popup-alt.css";
 
 /* Global context menu style */
 .context-menu,

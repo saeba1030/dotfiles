@@ -4,16 +4,19 @@ debug: false
 update_check: false
 bars:
   primary-bar:
-    style: "adaptive"
+    # style: "adaptive"
+    style: "bar"
     enabled: true
     screens: ["*"]
     class_name: "yasb-bar"
     alignment:
       position: "top"
     blur_effect:
-      enabled: true 
+      # enabled: true 
+      enabled: false 
       dark_mode: true
-      round_corners: true
+      # round_corners: true
+      round_corners: false
       border_color: None
     window_flags:
       always_on_top: false
@@ -42,12 +45,43 @@ widgets:
       max_length: 56
       max_length_ellipsis: "..."
       monitor_exclusive: false
+  # clock:
+  #   type: "yasb.clock.ClockWidget"
+  #   options:
+  #     label: "{%a, %d %b %H:%M}"
+  #     label_alt: "{%A, %d %B %Y %H:%M:%S}"
+  #     timezones: []
   clock:
     type: "yasb.clock.ClockWidget"
     options:
-      label: "{%a, %d %b %H:%M}"
-      label_alt: "{%A, %d %B %Y %H:%M:%S}"
+      # label: "<span>{icon}</span> <span>{alarm}</span> {%H:%M:%S}"
+      label: "<span>{alarm}</span> {%a, %d %b %H:%M}"
+      label_alt: "\uf017 {%d-%m-%y %H:%M:%S}"
+      locale: ""
       timezones: []
+      alarm_icons:
+        enabled: "\uf0f3"
+        disabled: "\uf0a2"
+        snooze: "\uf1f6"
+      calendar: 
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "system"
+        alignment: "center"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+        show_holidays: false
+        show_week_numbers: true
+        show_years: true
+        country_code: "AR"
+        holiday_color: "#FF6464"
+        extended: false
+      callbacks:
+        on_left: "toggle_calendar"
+        on_middle: "next_timezone"
+        on_right: "toggle_label"
   volume:
     type: "yasb.volume.VolumeWidget"
     options:

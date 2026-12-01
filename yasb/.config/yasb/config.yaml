@@ -194,9 +194,9 @@ widgets:
         host: "localhost"
         port: 4455
         password: "mVkyoDYgG0Vpt8JQ"
-      keybindings:
-      - keys: "ctrl+alt+r"
-        action: "toggle_record"
+      # keybindings:
+      # - keys: "ctrl+alt+r"
+      #   action: "toggle_record"
       icons:
         recording: "\ueba7"
         stopped: "\ueba7"

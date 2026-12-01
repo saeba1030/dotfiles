@@ -41,23 +41,20 @@ widgets:
       label_alt: "[class_name='{win[class_name]}' exe='{win[process][name]}' hwnd={win[hwnd]}]"
       label_no_window: ""
       label_icon: true
-      label_icon_size: 14
+      label_icon_size: 16
       max_length: 56
       max_length_ellipsis: "..."
       monitor_exclusive: false
-  # clock:
-  #   type: "yasb.clock.ClockWidget"
-  #   options:
-  #     label: "{%a, %d %b %H:%M}"
-  #     label_alt: "{%A, %d %B %Y %H:%M:%S}"
-  #     timezones: []
   clock:
     type: "yasb.clock.ClockWidget"
     options:
       # label: "<span>{icon}</span> <span>{alarm}</span> {%H:%M:%S}"
+      # label: "{%a, %d %b %H:%M}"
       label: "<span>{alarm}</span> {%a, %d %b %H:%M}"
+      # label_alt: "{%A, %d %B %Y %H:%M:%S}"
       label_alt: "\uf017 {%d-%m-%y %H:%M:%S}"
       locale: ""
+      tooltip: false
       timezones: []
       alarm_icons:
         enabled: "\uf0f3"
@@ -72,16 +69,19 @@ widgets:
         direction: "down"
         offset_top: 6
         offset_left: 0
-        show_holidays: false
+        show_holidays: true
         show_week_numbers: true
         show_years: true
-        country_code: "AR"
-        holiday_color: "#FF6464"
+        country_code: "CN"
+        # holiday_color: "#FF6464"
+        # holiday_color: "#a6e3a1"
+        holiday_color: "#00ff00"
         extended: false
       callbacks:
         on_left: "toggle_calendar"
-        on_middle: "next_timezone"
-        on_right: "toggle_label"
+        on_middle: "toggle_alarm"
+        # on_right: "toggle_label"
+        on_right: "toggle_timer"
   volume:
     type: "yasb.volume.VolumeWidget"
     options:

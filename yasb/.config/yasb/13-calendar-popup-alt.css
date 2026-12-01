@@ -24,14 +24,14 @@
 .clock-popup.timer,
 .clock-popup.calendar {
     min-width: 460px;
-    background-color: rgba(17, 17, 27, 0.4);
+    background-color: rgba(17, 17, 27, 0.8);
 }
 
 .clock-popup.calendar .calendar-table,
 .clock-popup.calendar .calendar-table::item {
     background-color: rgba(17, 17, 27, 0);
     color: rgba(162, 177, 196, 0.85);
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     margin: 0;
     padding: 0;
     border: none;
@@ -50,7 +50,7 @@
 .clock-popup.calendar .month-label,
 .clock-popup.calendar .year-label,
 .clock-popup.calendar .date-label {
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-size: 16px;
     color: #fff;
     font-weight: 700;
@@ -84,14 +84,14 @@
 }
 .clock-popup.calendar .extended-container .upcoming-events-header {
     font-size: 12px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     margin: 4px 0 8px 0;
     color: #d2d6e2;
 }
 .clock-popup.calendar .extended-container .upcoming-events-item {
     font-size: 12px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     padding: 3px 0;
     color: #b2b6c0;
@@ -113,7 +113,7 @@
 }
 .clock-popup .clock-label-timer {
     font-size: 13px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     color: #8d9196;
 }
@@ -121,7 +121,7 @@
     font-size: 48px;
     background-color: transparent;
     border: none;
-    font-family: monospace, "Tahoma", "Segoe UI";
+    /* font-family: monospace, "Tahoma", "Segoe UI"; */
     font-weight: 600;
     color: #ced3d8;
 }
@@ -132,7 +132,7 @@
 /* Dialog Buttons */
 .clock-popup .button {
     border-radius: 4px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     font-size: 13px;
     min-height: 28px;
@@ -195,7 +195,7 @@
 }
 .clock-popup .alarm-input-title {
     font-size: 14px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     color: #d2d6e2;
     background-color: rgba(255, 255, 255, 0.1);
@@ -225,7 +225,7 @@
 }
 .active-alarm-window .alarm-title {
     font-size: 24px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     color: #ffffff;
     max-width: 500px;
@@ -233,14 +233,14 @@
 }
 .active-alarm-window .alarm-info {
     font-size: 16px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     color: #b2b6c0;
     margin-bottom: 32px;
 }
 .active-alarm-window .button {
     border-radius: 4px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-weight: 600;
     font-size: 14px;
     min-height: 36px;

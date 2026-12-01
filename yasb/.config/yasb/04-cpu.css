@@ -1,0 +1,35 @@
+.cpu-widget {
+    padding: 0 8px;
+}
+
+.cpu-widget .widget-container .label {
+    font-size: 13px;
+    color: #cdd6f4;
+}
+
+.cpu-widget .widget-container .icon {
+    font-size: 14px;
+    /* color: #89b4fa; */
+}
+
+.cpu-widget .widget-container .label.status-low {
+    color: #a6e3a1; /* Green */
+}
+
+.cpu-widget .widget-container .label.status-medium {
+    color: #f9e2af; /* Yellow */
+}
+
+.cpu-widget .widget-container .label.status-high {
+    color: #fab387; /* Orange */
+}
+
+.cpu-widget .widget-container .label.status-critical {
+    color: #f38ba8; /* Red */
+}
+
+/* Progress bar customization */
+.cpu-widget .progress-container {
+    margin-right: 6px;
+}
+

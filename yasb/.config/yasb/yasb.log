@@ -1,0 +1,854 @@
+2026-12-01 11:38:36,968 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:38:36,968 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:38:36,968 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:39:46,655 [INFO] [MainThread] [root/welcome.py:906]: Created config file at C:\Users\liuyi\.config\yasb\config.yaml
+2026-12-01 11:39:46,656 [INFO] [MainThread] [root/welcome.py:915]: Created styles file at C:\Users\liuyi\.config\yasb\styles.css
+2026-12-01 11:39:46,804 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:39:46,842 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:39:46,887 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-01 11:39:46,929 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:39:46,929 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-01 11:39:46,930 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:39:46,930 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:39:47,456 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:39:47,488 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-01 11:43:07,877 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:43:07,978 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:43:07,983 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:43:08,005 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:43:08,009 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-01 11:43:08,010 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-12-01 11:43:08,018 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-01 11:43:08,266 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:43:08,267 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:43:08,267 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:43:08,510 [WARNING] [MainThread] [root/widget_builder.py:43]: No widget config could be found for widget 'memory
+2026-12-01 11:43:08,530 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:43:08,557 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-01 11:43:08,593 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-01 11:43:08,593 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:43:08,594 [ERROR] [MainThread] [root/widget_builder.py:104]: Failed to add undefined widget(s)  - The widget "memory" is undefined.
+2026-12-01 11:43:08,604 [INFO] [Dummy-5] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-01 11:43:08,605 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:43:08,612 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:43:08,612 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:43:08,623 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:43:18,502 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:43:18,618 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:43:18,624 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:43:18,644 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-01 11:43:18,645 [INFO] [Dummy-5] [root/windows_notification.py:122]: Notification service stopped
+2026-12-01 11:43:18,648 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:43:18,655 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-01 11:43:18,901 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:43:18,901 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:43:18,901 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:43:19,147 [WARNING] [MainThread] [root/widget_builder.py:43]: No widget config could be found for widget 'ram
+2026-12-01 11:43:19,168 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:43:19,195 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-01 11:43:19,231 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:43:19,232 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-01 11:43:19,232 [ERROR] [MainThread] [root/widget_builder.py:104]: Failed to add undefined widget(s)  - The widget "ram" is undefined.
+2026-12-01 11:43:19,241 [INFO] [Dummy-5] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-01 11:43:19,242 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:43:19,249 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:43:19,249 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:43:19,269 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:43:27,037 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:43:27,153 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:43:27,158 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:43:27,179 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:43:27,183 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-01 11:43:27,183 [INFO] [Dummy-5] [root/windows_notification.py:122]: Notification service stopped
+2026-12-01 11:43:27,191 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-01 11:43:27,438 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:43:27,439 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:43:27,439 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:43:27,706 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:43:27,733 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-01 11:43:27,769 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:43:27,769 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-01 11:43:27,770 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:43:27,770 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:43:27,785 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:43:27,792 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-01 11:43:27,793 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:46:43,587 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:46:43,693 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:46:43,699 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:46:43,720 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:46:43,723 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-01 11:46:43,724 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-12-01 11:46:43,731 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-01 11:46:43,980 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:46:43,980 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:46:43,980 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:46:44,255 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:46:44,281 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-12-01 11:46:44,349 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:46:44,349 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-12-01 11:46:44,351 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:46:44,351 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:46:44,364 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:46:44,366 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:46:44,368 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-12-01 11:53:18,841 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-12-01 11:53:18,841 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-12-01 11:53:18,948 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:53:18,971 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:53:18,975 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-12-01 11:53:18,976 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-12-01 11:53:18,986 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-12-01 11:53:19,490 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:53:19,491 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:53:19,491 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:53:19,759 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-01 11:53:19,814 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:53:19,879 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:53:19,939 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 11:53:19,940 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:53:19,941 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:53:19,942 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:53:19,957 [INFO] [Dummy-8] [root/event_listener.py:77]: Created named pipe yasb-bf599555-ed3a-11f1-88f2-5802057cd47b
+2026-12-01 11:53:19,960 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:53:19,963 [WARNING] [Dummy-8] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 11:53:21,811 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:53:21,811 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:53:32,168 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:53:32,168 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:53:42,529 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:53:42,529 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:53:52,870 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:53:52,870 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:54:03,226 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:54:03,226 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:54:13,577 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:54:13,577 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:54:23,900 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:54:23,900 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:54:34,257 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:54:34,258 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:54:44,590 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:54:44,590 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:54:49,164 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:54:49,278 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:54:49,281 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:54:49,306 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 11:54:49,309 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:54:49,558 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:54:49,558 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:54:49,559 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:54:49,810 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-01 11:54:49,889 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:54:49,902 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:54:49,947 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:54:49,947 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 11:54:49,948 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:54:49,948 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:54:49,963 [INFO] [Dummy-8] [root/event_listener.py:77]: Created named pipe yasb-f4ff9e80-ed3a-11f1-848c-5802057cd47b
+2026-12-01 11:54:50,474 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:54:50,478 [WARNING] [Dummy-8] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 11:54:51,036 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:54:51,036 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:55:01,360 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:55:01,360 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:55:11,691 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:55:11,691 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:55:22,023 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:55:22,023 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:55:32,482 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:55:32,482 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:55:42,813 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:55:42,813 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:55:53,142 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:55:53,142 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:56:03,499 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:56:03,499 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:56:13,820 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:56:13,820 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:56:24,266 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:56:24,266 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:56:34,629 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:56:34,629 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:56:44,958 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:56:44,959 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:56:55,275 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:56:55,275 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:57:05,622 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:57:05,622 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:57:15,966 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:57:15,966 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:57:23,883 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:57:23,997 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:57:24,001 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:57:24,024 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:57:24,029 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 11:57:24,274 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:57:24,275 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:57:24,275 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:57:24,601 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:57:24,626 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:57:24,658 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:57:24,658 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 11:57:24,659 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:57:24,659 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:57:24,673 [INFO] [Dummy-8] [root/event_listener.py:77]: Created named pipe yasb-5136b197-ed3b-11f1-a9e5-5802057cd47b
+2026-12-01 11:57:25,183 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:57:25,188 [WARNING] [Dummy-8] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 11:57:25,772 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:57:25,772 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:57:36,083 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:57:36,083 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:57:39,409 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:57:39,523 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:57:39,527 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:57:39,550 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:57:39,554 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 11:57:39,801 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:57:39,802 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:57:39,802 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:57:40,059 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-01 11:57:40,139 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:57:40,152 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:57:40,196 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 11:57:40,196 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:57:40,197 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:57:40,197 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:57:40,213 [INFO] [Dummy-8] [root/event_listener.py:77]: Created named pipe yasb-5a798db2-ed3b-11f1-ab86-5802057cd47b
+2026-12-01 11:57:40,215 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:57:40,220 [WARNING] [Dummy-8] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 11:57:40,954 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:57:40,954 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:57:51,261 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:57:51,261 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:58:01,585 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 11:58:01,585 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 11:58:02,830 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:58:02,936 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:58:02,940 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:58:02,963 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 11:58:02,966 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:58:03,214 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:58:03,215 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:58:03,215 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:58:03,488 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:58:03,544 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 11:58:03,544 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:58:03,545 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:58:03,545 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:58:03,558 [INFO] [Dummy-7] [root/event_listener.py:77]: Created named pipe yasb-68642c2c-ed3b-11f1-b1ea-5802057cd47b
+2026-12-01 11:58:03,560 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:58:03,565 [WARNING] [Dummy-7] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 11:58:03,569 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 11:59:44,332 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 11:59:44,442 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 11:59:44,447 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 11:59:44,473 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 11:59:44,477 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 11:59:44,722 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 11:59:44,722 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 11:59:44,723 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 11:59:44,995 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 11:59:45,052 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 11:59:45,052 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 11:59:45,053 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 11:59:45,053 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 11:59:45,065 [INFO] [Dummy-7] [root/event_listener.py:77]: Created named pipe yasb-a4e5132d-ed3b-11f1-bbbe-5802057cd47b
+2026-12-01 11:59:45,068 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 11:59:45,076 [WARNING] [Dummy-7] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 11:59:45,081 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:00:06,052 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:00:06,160 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:00:06,163 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:00:06,186 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:00:06,190 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 12:00:06,441 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:00:06,441 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:00:06,441 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:00:06,715 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:00:06,771 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-12-01 12:00:06,771 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:00:06,772 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:00:06,772 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:00:06,782 [INFO] [Dummy-7] [root/event_listener.py:77]: Created named pipe yasb-b1d72865-ed3b-11f1-b9d5-5802057cd47b
+2026-12-01 12:00:06,784 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:00:06,788 [WARNING] [Dummy-7] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-12-01 12:00:06,794 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:00:17,318 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:00:17,425 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:00:17,428 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:00:17,450 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-12-01 12:00:17,453 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:00:17,701 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:00:17,701 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:00:17,701 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:00:17,974 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:00:18,029 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:00:18,030 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:00:18,030 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:00:18,042 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:00:18,054 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:00:40,212 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:00:40,313 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:00:40,317 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:00:40,340 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:00:40,595 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:00:40,595 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:00:40,595 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:00:40,867 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:00:40,921 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:00:40,922 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:00:40,922 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:00:40,936 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:00:40,947 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:01:09,799 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:01:09,912 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:01:09,915 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:01:09,939 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:01:10,192 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:01:10,192 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:01:10,193 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:01:10,474 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:01:10,531 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:01:10,532 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:01:10,532 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:01:10,543 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:01:10,549 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:01:11,174 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:01:11,174 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:01:21,521 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:01:21,521 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:01:31,850 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:01:31,851 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:01:42,180 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:01:42,180 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:01:52,531 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:01:52,531 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:02,861 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:02,861 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:13,180 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:13,180 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:23,527 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:23,527 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:25,116 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:02:25,227 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:02:25,230 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:02:25,253 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:02:25,502 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:02:25,502 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:02:25,503 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:02:25,787 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:02:25,842 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:02:25,843 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:02:25,843 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:02:25,856 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:02:25,862 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:02:26,518 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:26,518 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:36,827 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:36,827 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:47,163 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:47,164 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:02:52,211 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:02:52,325 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:02:52,329 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:02:52,352 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:02:52,607 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:02:52,607 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:02:52,607 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:02:52,887 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:02:52,943 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:02:52,944 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:02:52,944 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:02:52,955 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:02:52,962 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:02:53,844 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:02:53,844 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:03:04,171 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:03:04,171 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:03:08,923 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:03:09,029 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:03:09,033 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:03:09,056 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:03:09,311 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:03:09,311 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:03:09,311 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:03:09,592 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:03:09,648 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:03:09,648 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:03:09,648 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:03:09,661 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:03:09,666 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:03:10,628 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:03:10,628 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:03:20,949 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:03:20,949 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:03:31,289 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:03:31,290 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:03:41,624 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:03:41,625 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:03:51,950 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:03:51,950 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:04:02,275 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:04:02,275 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:04:12,588 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:04:12,588 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:04:22,900 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:04:22,900 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:04:33,831 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:04:33,831 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:04:44,174 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:04:44,174 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:04:54,491 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:04:54,491 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:05:04,900 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:05:04,900 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:05:11,091 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:05:11,201 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:05:11,205 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:05:11,230 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:05:11,481 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:05:11,481 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:05:11,481 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:05:11,729 [ERROR] [MainThread] [root/weather.py:40]: API key or location is missing. Please provide a valid API key and location.
+2026-12-01 12:05:11,760 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:05:11,816 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:05:11,817 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:05:11,817 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:05:11,832 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:05:11,838 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:12:54,381 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:12:54,491 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:12:54,496 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:12:54,518 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:12:54,765 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:12:54,766 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:12:54,766 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:12:54,766 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:12:55,049 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:12:55,084 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:12:55,085 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:12:55,086 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:12:55,093 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:12:55,109 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:12:56,092 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:12:56,092 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:13:04,473 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:13:04,588 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:13:04,592 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:13:04,594 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:13:04,848 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:13:04,849 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:13:04,849 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:13:04,849 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:13:05,129 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:13:05,185 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:13:05,185 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:13:05,186 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:13:05,199 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:13:05,205 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:13:06,176 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:13:06,176 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:13:16,507 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:13:16,507 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:13:24,158 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:13:24,266 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:13:24,270 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:13:24,293 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:13:24,545 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:13:24,545 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:13:24,545 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:13:24,545 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:13:24,823 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:13:24,859 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:13:24,860 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:13:24,860 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:13:24,867 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:13:24,884 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:13:25,536 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:13:25,536 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:13:30,892 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:13:31,007 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:13:31,011 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:13:31,013 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:13:31,267 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:13:31,267 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:13:31,267 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:13:31,268 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:13:31,547 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:13:31,604 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:13:31,604 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:13:31,604 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:13:31,618 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:13:31,623 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:13:32,264 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:13:32,264 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:13:38,929 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:13:39,030 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:13:39,034 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:13:39,057 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:13:39,309 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:13:39,309 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:13:39,309 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:13:39,310 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:13:39,586 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:13:39,642 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:13:39,642 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:13:39,643 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:13:39,655 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:13:39,660 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:13:41,480 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:13:41,480 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:13:51,822 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:13:51,822 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:14:02,161 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:14:02,161 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:14:12,497 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:14:12,497 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:14:22,821 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:14:22,821 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:14:33,230 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:14:33,230 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:14:43,574 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:14:43,574 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:14:53,901 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:14:53,901 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:15:04,225 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:15:04,225 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:15:14,542 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:15:14,542 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:15:24,860 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:15:24,860 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:15:35,216 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:15:35,216 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:15:45,564 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:15:45,565 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:15:55,914 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:15:55,914 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:16:06,271 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:16:06,271 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:16:16,623 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-12-01 12:16:16,623 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-12-01 12:16:25,588 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:16:25,693 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:16:25,696 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:16:25,719 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:16:25,975 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:16:25,976 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:16:25,976 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:16:25,976 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:16:26,241 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:16:26,298 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:16:26,298 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:16:26,299 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:16:26,313 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:16:26,325 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:17:07,080 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:17:07,188 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:17:07,191 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:17:07,215 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:17:07,467 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:17:07,468 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:17:07,468 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:17:07,468 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:17:07,734 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:17:07,791 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:17:07,792 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:17:07,792 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:17:07,807 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:17:07,817 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:17:31,298 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:17:31,401 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:17:31,404 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:17:31,429 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:17:31,682 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:17:31,682 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:17:31,682 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:17:31,682 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:17:31,950 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:17:32,006 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:17:32,007 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:17:32,007 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:17:32,020 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:17:32,029 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:18:38,463 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:18:38,576 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:18:38,580 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:18:38,603 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:18:38,858 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:18:38,859 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:18:38,859 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:18:38,859 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:18:39,151 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:18:39,204 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:18:39,261 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:18:39,261 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:18:39,261 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:18:39,780 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:20:46,458 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:20:46,563 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:20:46,567 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:20:46,591 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:20:46,852 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:20:46,852 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:20:46,853 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:20:46,853 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:20:47,148 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:20:47,207 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:20:47,208 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:20:47,208 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:20:47,225 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:20:47,227 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:21:40,865 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:21:40,865 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:21:40,866 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:21:40,866 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:21:41,160 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:21:41,221 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:21:41,222 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:21:41,222 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:21:41,234 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:21:41,238 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:22:54,393 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:22:54,506 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:22:54,509 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:22:54,535 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:22:54,792 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:22:54,793 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:22:54,793 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:22:54,793 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:22:55,091 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:22:55,151 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:22:55,152 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:22:55,152 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:22:55,171 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:22:55,187 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:23:16,498 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:23:16,605 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:23:16,608 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:23:16,634 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:23:16,887 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:23:16,887 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:23:16,887 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:23:16,887 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:23:17,189 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:23:17,263 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:23:17,325 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:23:17,326 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:23:17,327 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:23:17,327 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:23:17,335 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:23:43,521 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:23:43,637 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:23:43,640 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:23:43,664 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:23:43,669 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:23:43,923 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:23:43,923 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:23:43,923 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:23:43,923 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:23:44,223 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:23:44,294 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:23:44,355 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:23:44,358 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:23:44,358 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:23:44,358 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:23:44,367 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:26:56,618 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:26:56,621 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:27:20,302 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:27:20,304 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:27:20,310 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:27:20,311 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:47,921 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:47,927 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:52,825 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:52,831 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:52,832 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:59,323 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:59,328 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:28:59,330 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:30:04,306 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:30:04,414 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:30:04,417 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:30:04,442 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:30:04,447 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:30:04,706 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:30:04,706 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:30:04,706 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:30:04,706 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:30:05,009 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:30:05,080 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:30:05,140 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:30:05,142 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:30:05,143 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:30:05,143 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:30:05,152 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:30:41,375 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:30:41,377 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:30:41,378 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:32:18,086 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:32:18,200 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:32:18,204 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:32:18,229 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:32:18,234 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:32:18,484 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:32:18,484 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:32:18,484 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:32:18,484 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:32:18,783 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:32:18,854 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:32:18,929 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:32:18,931 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:32:18,931 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:32:18,931 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:32:18,939 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:33:24,464 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:33:24,570 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:33:24,574 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:33:24,599 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:33:24,604 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:33:24,855 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:33:24,856 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:33:24,856 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:33:24,856 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:33:25,153 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:33:25,225 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:33:25,303 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:33:25,305 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:33:25,305 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:33:25,306 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:33:25,313 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:34:03,124 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:34:03,230 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:34:03,234 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:34:03,259 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:34:03,263 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:34:03,516 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:34:03,516 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:34:03,516 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:34:03,517 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:34:03,810 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:34:03,882 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:34:03,955 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:34:03,957 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:34:03,958 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:34:03,958 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:34:03,966 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:35:28,028 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-01 12:35:28,141 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:35:28,145 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-01 12:35:28,170 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:35:28,175 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:35:28,423 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:35:28,423 [INFO] [MainThread] [root/env.py:22]: Loaded environment variables from C:\Users\liuyi\.config\yasb\.env
+2026-12-01 12:35:28,424 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:35:28,424 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:35:28,721 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:35:28,794 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:35:28,869 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:35:28,872 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:35:28,872 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:35:28,873 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:35:28,880 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:39:27,667 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:27,670 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:27,679 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:27,681 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:27,685 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:28,106 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:28,109 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:54,254 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:54,256 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:39:54,257 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:40:39,863 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:40:39,905 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:03,522 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:03,523 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:03,529 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:03,530 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:03,532 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:26,296 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:42:26,298 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:43:57,868 [INFO] [MainThread] [root/controller.py:22]: Reloading Bar from context menu...
+2026-12-01 12:43:57,983 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:43:58,023 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:43:58,028 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:43:58,279 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:43:58,279 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:43:58,279 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:43:58,580 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:43:58,653 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:43:58,764 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:43:58,767 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:43:58,767 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:43:58,767 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:43:58,775 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:44:13,170 [INFO] [MainThread] [root/controller.py:22]: Reloading Bar from context menu...
+2026-12-01 12:44:13,283 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:44:13,326 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:44:13,332 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:44:13,588 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:44:13,589 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:44:13,589 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:44:13,885 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:44:13,960 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:44:14,071 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:44:14,074 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:44:14,074 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:44:14,074 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:44:14,081 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:44:25,253 [INFO] [MainThread] [root/controller.py:22]: Reloading Bar from context menu...
+2026-12-01 12:44:25,360 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:44:25,402 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:44:25,406 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:44:25,646 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:44:25,647 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:44:25,647 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:44:25,948 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:44:26,020 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:44:26,150 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:44:26,153 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:44:26,153 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:44:26,153 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:44:26,162 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:44:37,333 [INFO] [MainThread] [root/controller.py:22]: Reloading Bar from context menu...
+2026-12-01 12:44:37,444 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:44:37,484 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:44:37,488 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:44:37,736 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:44:37,736 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:44:37,737 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:44:38,041 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:44:38,113 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:44:38,226 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:44:38,228 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:44:38,229 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:44:38,229 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:44:38,236 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:45:04,191 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:45:04,232 [ERROR] [MainThread] [MediaWidget/media.py:929]: Error creating corner mask, return default thumb: y1 must be greater than or equal to y0
+2026-12-01 12:45:54,789 [INFO] [MainThread] [root/controller.py:22]: Reloading Bar from context menu...
+2026-12-01 12:45:54,890 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-01 12:45:54,931 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-01 12:45:54,936 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-01 12:45:55,180 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:45:55,180 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:45:55,181 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:45:55,482 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:45:55,549 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:45:55,636 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:45:55,639 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:45:55,639 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:45:55,639 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:45:55,647 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-12-01 12:49:02,562 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-12-01 12:49:02,562 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-01 12:49:02,562 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-01 12:49:02,866 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-01 12:49:02,935 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8600)
+2026-12-01 12:49:03,035 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-01 12:49:03,037 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-01 12:49:03,038 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\liuyi\.config\yasb
+2026-12-01 12:49:03,038 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-01 12:49:03,045 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started

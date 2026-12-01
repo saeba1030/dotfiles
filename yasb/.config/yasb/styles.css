@@ -12,13 +12,15 @@
     --inactive-color: rgba(93, 114, 135, 0.5);
 }
 
+@import "12-calendar-popup.css";
+
 /* Global context menu style */
 .context-menu,
 .context-menu .menu-checkbox {
     background-color: #202020;
     border: none;
     padding: 4px 0px;
-    font-family: 'Segoe UI';
+    /* font-family: 'Segoe UI'; */
     font-size: 12px;
     color: #FFFFFF;
 }

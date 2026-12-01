@@ -1,0 +1,82 @@
+.obs-widget {
+    padding: 0 5px;
+}
+.obs-widget .widget-container {
+    /* Container for all buttons */
+}
+/* Icon styles (all icons) */
+.obs-widget .icon {
+    min-width: 20px;
+    max-width: 20px;
+    font-size: 14px;
+    min-height: 24px;
+}
+/* Record button states (icon class) */
+.obs-widget .icon.record.recording {
+    color: #ff3b3b;
+}
+.obs-widget .icon.record.paused {
+    color: #bfc93b;
+}
+.obs-widget .icon.record.stopped {
+    color: #90939c;
+}
+
+/* Record time label (label class) */
+.obs-widget .label.record-time {
+    font-size: 12px;
+    /* font-family: "Segoe UI"; */
+    color: #ffffff;
+}
+
+/* Virtual camera button (icon class) */
+.obs-widget .icon.virtual-cam.on {
+    color: #c4ff3b;
+}
+.obs-widget .icon.virtual-cam.off {
+    color: #90939c;
+}
+
+/* Studio mode button (icon class) */
+.obs-widget .icon.studio-mode.on {
+    color: #3ba0ff;
+}
+.obs-widget .icon.studio-mode.off {
+    color: #90939c;
+}
+
+/* Stream button (icon class) */
+.obs-widget .icon.stream.on {
+    color: #ff3b3b;
+}
+.obs-widget .icon.stream.off {
+    color: #90939c;
+}
+.obs-widget .icon.stream.starting {
+    color: #ffaa3b;
+}
+.obs-widget .icon.stream.stopping {
+    color: #ffaa3b;
+}
+
+/* Stream time label (label class) */
+.obs-widget .label.stream-time {
+    font-size: 12px;
+    /* font-family: "Segoe UI"; */
+    color: #ffffff;
+}
+
+/* Scene name label (label class) */
+.obs-widget .label.scene-name {
+    font-size: 12px;
+    /* font-family: "Segoe UI"; */
+    color: #c4ff3b;
+}
+
+/* Stream stats label (label class) */
+.obs-widget .label.stream-stats {
+    font-size: 12px;
+    /* font-family: "Segoe UI"; */
+    color: #aaaaaa;
+}
+

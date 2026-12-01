@@ -1,6 +1,7 @@
 watch_stylesheet: true
 watch_config: true
 debug: false
+update_check: false
 bars:
   primary-bar:
     style: "adaptive"
@@ -27,7 +28,7 @@ bars:
       right: 0
     widgets:
       left: ["power_menu","active_window","taskbar"]
-      center: ["clock","apps","media"]
+      center: ["clock","apps","media","obs"]
       right: ["systray","wallpapers","cpu","volume"]
 widgets:
   active_window:
@@ -59,6 +60,8 @@ widgets:
         - "\uf027"
         - "\uf028"
       callbacks:
+        on_left: "toggle_volume_menu"
+        on_middle: "toggle_mute"
         on_right: "exec cmd.exe /c start ms-settings:sound"
   power_menu:
     type: "yasb.power_menu.PowerMenuWidget"
@@ -88,6 +91,7 @@ widgets:
       show_unpinned: true
       show_battery: false
       show_volume: false
+      show_network: true
   media:
     type: "yasb.media.MediaWidget"
     options:
@@ -183,3 +187,34 @@ widgets:
         show_graph: true
         show_graph_grid: true
         graph_history_size: 60
+  obs:
+    type: "yasb.obs.ObsWidget"
+    options:
+      connection:
+        host: "localhost"
+        port: 4455
+        password: "mVkyoDYgG0Vpt8JQ"
+      keybindings:
+      - keys: "ctrl+alt+r"
+        action: "toggle_record"
+      icons:
+        recording: "\ueba7"
+        stopped: "\ueba7"
+        paused: "\ueba7"
+        virtual_cam_on: "\udb81\udda0"
+        virtual_cam_off: "\udb81\udda0"
+        studio_mode_on: "\udb84\uddd8"
+        studio_mode_off: "\udb84\uddd8"
+        streaming: "\udb82\udd02"
+        streaming_stopped: "\udb82\udd02"
+      hide_when_not_recording: false
+      blinking_icon: true
+      show_record_time: true
+      show_virtual_cam: false
+      show_studio_mode: false
+      show_stream: false
+      show_stream_time: true
+      show_scene_name: true
+      show_stream_stats: true
+      tooltip: true
+

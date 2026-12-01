@@ -12,6 +12,7 @@
     --inactive-color: rgba(93, 114, 135, 0.5);
 }
 
+@import "01-obs.css";
 @import "12-calendar-popup.css";
 
 /* Global context menu style */

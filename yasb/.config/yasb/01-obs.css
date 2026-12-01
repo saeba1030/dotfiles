@@ -70,7 +70,8 @@
 .obs-widget .label.scene-name {
     font-size: 12px;
     /* font-family: "Segoe UI"; */
-    color: #c4ff3b;
+    /* color: #c4ff3b; */
+    color: #ffffff;
 }
 
 /* Stream stats label (label class) */

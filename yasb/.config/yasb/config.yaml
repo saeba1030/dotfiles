@@ -28,7 +28,7 @@ bars:
     widgets:
       left: ["power_menu","active_window","taskbar"]
       center: ["clock","apps","media"]
-      right: ["systray","wallpapers","volume"]
+      right: ["systray","wallpapers","cpu","volume"]
 widgets:
   active_window:
     type: "yasb.active_window.ActiveWindowWidget"
@@ -153,3 +153,32 @@ widgets:
         image_width: 220
         orientation: "portrait"
         image_corner_radius: 20
+  cpu:
+    type: "yasb.cpu.CpuWidget"
+    options:
+      label: "<span>\uf4bc</span> {info[percent][total]}%"
+      label_alt: "<span>\uf437</span> {info[freq][current]} MHz"
+      update_interval: 2000
+      cpu_thresholds:
+        low: 25
+        medium: 50
+        high: 90
+      histogram_icons:
+        - "\u2581" # 0%
+        - "\u2581" # 10%
+        - "\u2582" # 20%
+        - "\u2583" # 30%
+        - "\u2584" # 40%
+        - "\u2585" # 50%
+        - "\u2586" # 60%
+        - "\u2587" # 70%
+        - "\u2588" # 80%+
+      histogram_num_columns: 8
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "toggle_menu"
+      menu:
+        enabled: true
+        show_graph: true
+        show_graph_grid: true
+        graph_history_size: 60

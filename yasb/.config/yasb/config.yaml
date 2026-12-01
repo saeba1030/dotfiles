@@ -197,7 +197,7 @@ widgets:
     options:
       label: "<span>\uf4bc</span> {info[percent][total]}%"
       label_alt: "<span>\uf437</span> {info[freq][current]} MHz"
-      update_interval: 2000
+      update_interval: 3000
       cpu_thresholds:
         low: 25
         medium: 50

@@ -121,9 +121,10 @@ widgets:
         # - { icon: "\uf0a2", launch: "notification_center" }
         # - { icon: "\uf002", launch: "search" }
         - { icon: "\uf437", launch: "cmd /c Taskmgr", name: "Task Manager" }
+        - { icon: "\uefc5", launch: "cmd /c resmon", name: "Resource Monitor" }
         - { icon: "\uf489", launch: "wt", name: "Terminal" }
-        # - { icon: "C:\\Program Files\\Mozilla Firefox\\browser\\VisualElements\\VisualElements_150.png", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" }
-        - { icon: "C:\\Users\\liuyi\\Pictures\\firefox-icon.png", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
+        # - { icon: "C:\\Users\\liuyi\\Pictures\\firefox-icon.png", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
+        - { icon: "\udb81\udc4d", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
   github:
     type: "yasb.github.GithubWidget"
     options:

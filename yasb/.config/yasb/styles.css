@@ -47,6 +47,10 @@
     color: var(--icon-color);
 }
 
+.media-widget .widget-container {
+    min-width: 200px;
+}
+
 /* --- Widget Labels --- */
 .widget .label {
     padding: 0px 2px;

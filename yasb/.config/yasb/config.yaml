@@ -95,9 +95,9 @@ widgets:
       label_alt: "{title}"
       hide_empty: true
       callbacks:
-        on_left: "toggle_label"
-        on_middle: "do_nothing"
-        on_right: "do_nothing"
+        on_left: "open_media_source"
+        on_middle: "toggle_label"
+        on_right: "toggle_media_menu"
       max_field_size:
         label: 20
         label_alt: 30
@@ -105,7 +105,7 @@ widgets:
       controls_only: false
       controls_left: false
       controls_hide: false
-      thumbnail_alpha: 80
+      thumbnail_alpha: 70
       thumbnail_padding: 8
       thumbnail_corner_radius: 16
       icons:

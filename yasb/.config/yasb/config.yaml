@@ -158,6 +158,7 @@ widgets:
       app_list:
         # - { icon: "\uf0a2", launch: "notification_center" }
         # - { icon: "\uf002", launch: "search" }
+        - { icon: "\uf002", launch: "C:\\Users\\liuyi\\scoop\\apps\\everything-lite\\current\\Everything.exe", name: "Search" }
         - { icon: "\uf437", launch: "cmd /c Taskmgr", name: "Task Manager" }
         - { icon: "\uefc5", launch: "cmd /c resmon", name: "Resource Monitor" }
         - { icon: "\uf489", launch: "wt", name: "Terminal" }

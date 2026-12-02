@@ -291,4 +291,5 @@ widgets:
       callbacks:
         on_left: "toggle_menu"
         # on_right: "toggle_label"
-        on_right: "update_label"
+        on_middle: "update_label"
+        on_right: "exec cmd.exe /c start ms-settings:network"

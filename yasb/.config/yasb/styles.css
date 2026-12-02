@@ -17,6 +17,7 @@
 /* @import "03-language.css"; */
 @import "04-cpu.css";
 @import "05-traffic.css";
+@import "06-volume.css";
 /* @import "12-calendar-popup.css"; */
 @import "13-calendar-popup-alt.css";
 
@@ -334,10 +335,10 @@
 }
 
 /* --- Volume Widget --- */
-.volume-widget .icon {
-    color: var(--foreground-color);
-    margin: 1px 2px 0 0;
-}
+/* .volume-widget .icon { */
+/*     color: var(--foreground-color); */
+/*     margin: 1px 2px 0 0; */
+/* } */
 
 /* --- Battery Widget --- */
 .battery-widget .icon {

@@ -93,6 +93,14 @@ widgets:
         - "\uf027"
         - "\uf027"
         - "\uf028"
+      audio_menu:
+        show_apps: true
+        show_app_labels: false
+        show_app_icons: true
+        show_apps_expanded: false
+        app_icons:
+          toggle_down: "\uf078"
+          toggle_up: "\uf077"
       callbacks:
         on_left: "toggle_volume_menu"
         on_middle: "toggle_mute"

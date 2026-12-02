@@ -161,8 +161,9 @@ widgets:
         - { icon: "\uf437", launch: "cmd /c Taskmgr", name: "Task Manager" }
         - { icon: "\uefc5", launch: "cmd /c resmon", name: "Resource Monitor" }
         - { icon: "\uf489", launch: "wt", name: "Terminal" }
-        # - { icon: "C:\\Users\\liuyi\\Pictures\\firefox-icon.png", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
-        - { icon: "\udb81\udc4d", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
+        - { icon: "\uebaf", launch: "C:\\Users\\liuyi\\scoop\\apps\\notepadplusplus\\current\\notepad++.exe", name: "Notepad++" }
+        # - { icon: "\udb81\udc4d", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
+        - { icon: "\U000f0239", launch: "C:\\Program Files\\Mozilla Firefox\\firefox.exe", name: "Firefox" }
   taskbar:
     type: "yasb.taskbar.TaskbarWidget"
     options:

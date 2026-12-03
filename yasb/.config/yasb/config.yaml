@@ -145,8 +145,8 @@ widgets:
         on_middle: "toggle_label"
         on_right: "toggle_media_menu"
       max_field_size:
-        label: 20
-        label_alt: 30
+        label: 15
+        label_alt: 20
       show_thumbnail: true
       controls_only: false
       controls_left: false

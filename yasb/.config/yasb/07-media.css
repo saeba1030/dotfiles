@@ -1,6 +1,10 @@
 .media-widget .widget-container {
     min-width: 260px;
 }
+.media-widget .btn:hover {
+    /* color: #babfd3; */
+    color: #74b0ff;
+}
 
 .media-menu {
     min-width: 440px;
